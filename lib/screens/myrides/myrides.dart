@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../config/sample_data.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'package:auto_size_text/auto_size_text.dart';
@@ -171,7 +172,7 @@ class MyRidesTab extends StatelessWidget {
         : [
       {
         'isMine': true,
-        'name': '홍길동',
+        'name': kSampleUserName,
         'date': '4월 3일',
         'time': '15:00',
         'route': ['오흠', '다이소', '유야'],
@@ -185,24 +186,24 @@ class MyRidesTab extends StatelessWidget {
         : [
       {
         'isMine': false,
-        'name': '홍길동',
+        'name': kSampleUserName,
         'date': '4월 3일',
         'time': '15:00',
         'route': ['오흠', '다이소', '유야'],
         'price': '1,200원',
         'status': '2 / 4',
-        'account': 'SAMPLE-BANK 000-0000-0000 예금주',
+        'account': kSampleBankInfo,
         'isTaxi': false,
       },
       {
         'isMine': false,
-        'name': '홍길동',
+        'name': kSampleUserName,
         'date': '4월 3일',
         'time': '15:00',
         'route': ['오흠', '다이소', '유야'],
         'price': '택시',
         'status': '2 / 4',
-        'account': 'SAMPLE-BANK 000-0000-0000 예금주',
+        'account': kSampleBankInfo,
         'isTaxi': true,
       },
     ];

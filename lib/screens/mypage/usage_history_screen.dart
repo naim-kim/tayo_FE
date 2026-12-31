@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../config/sample_data.dart';
 import 'package:flutter/services.dart';
 
 class UsageHistoryScreen extends StatelessWidget {
@@ -7,24 +8,24 @@ class UsageHistoryScreen extends StatelessWidget {
   // 샘플 데이터
   List<Map<String, dynamic>> get sampleHistory => [
     {
-      "user": "홍길동",
+      "user": kSampleUserName,
       "date": "4월 3일",
       "time": "15:00",
       "start": "오흡",
       "via": "다이소",
       "end": "유아",
-      "bank": "SAMPLE-BANK 000-0000-0000 예금주",
+      "bank": kSampleBankInfo,
       "type": "카풀",
       "amount": "1,200원",
     },
     {
-      "user": "홍길동",
+      "user": kSampleUserName,
       "date": "4월 3일",
       "time": "15:00",
       "start": "오흡",
       "via": "다이소",
       "end": "유아",
-      "bank": "SAMPLE-BANK 000-0000-0000 예금주",
+      "bank": kSampleBankInfo,
       "type": "택시",
       "amount": null,
     },

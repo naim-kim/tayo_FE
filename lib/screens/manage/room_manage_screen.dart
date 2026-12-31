@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../config/sample_data.dart';
 
 // 탑승자 정보 모델
 class Rider {
@@ -231,12 +232,12 @@ void main() {
     home: RoomManageScreen(
       title: '카풀_관리하기',
       dateTime: '2025.05.01 15:00',
-      bank: 'SAMPLE-BANK 000-0000-0000 예금주',
+      bank: kSampleBankInfo,
       price: '1,200원',
       carNumber: '11가 2222',
       stops: ['오흠', '비벤', '다이소', '유아', '이원'],
       riders: [
-        Rider(name: '홍길동', status: '입금 대기중'),
+        Rider(name: kSampleUserName, status: '입금 대기중'),
         Rider(name: '김한서', status: '입금 완료'),
         Rider(name: '김한빈', status: '입금 대기중'),
         Rider(name: '김한복', status: '입금 완료'),
